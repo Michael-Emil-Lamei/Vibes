@@ -19,7 +19,7 @@
 
   --font-main:  "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --max-width:  1100px;         /* width of the content column   */
-  --radius:     12px;           /* roundness of card corners     */
+  --radius:     5px;           /* roundness of card corners     */
 }
 
 
@@ -106,7 +106,7 @@ a {
 /* ---------- 4. Hero (big title area at the top of each page) ---------- */
 .hero {
   padding: 72px 0 56px;
-  background: linear-gradient(135deg, #1a0f3a 0%, var(--color-bg) 60%);
+  background: linear-gradient(250deg, #e10600 0%, #0b1026 70%);
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -167,9 +167,10 @@ a {
 /* ---------- 7. Cards ---------- */
 .card {
   background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
+  border: 2px dashed var(--color-border);
   border-radius: var(--radius);
   padding: 24px;
+  border-top: 4px solid var(--color-accent);
 }
 
 .card h3 {
@@ -240,7 +241,7 @@ a {
   display: block;
   font-size: 2.6rem;
   font-weight: 800;
-  color: var(--color-highlight);
+  color: var(--color-accent);
   line-height: 1.2;
 }
 
@@ -270,7 +271,7 @@ a {
   top: 4px;
   width: 17px;
   height: 17px;
-  border-radius: 50%;
+  border-radius: 3px;
   background-color: var(--color-bg);
   border: 3px solid var(--color-accent);
 }
@@ -285,16 +286,16 @@ a {
   display: inline-block;
   margin-bottom: 6px;
   padding: 2px 12px;
+  border: solid, var(--color-accent);
   border-radius: 999px;
-  background-color: var(--color-accent);
-  color: #ffffff;
+  color: var(--color-accent);
   font-weight: 700;
   font-size: 0.9rem;
 }
 
 .timeline-item.champion .timeline-year {
-  background-color: #f5c518;
-  color: #1a1a1a;
+  border: solid, #f5c518;
+  color: #f5c518;
 }
 
 .timeline-item h3 {
@@ -343,7 +344,7 @@ a {
 .button {
   display: inline-block;
   padding: 12px 28px;
-  border-radius: 999px;
+  border-radius: 5px;
   background-color: var(--color-accent);
   color: #ffffff;
   font-weight: 700;
